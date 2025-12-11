@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+*{
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;}
+
+  /* hover css */
+
+  th:hover{
+  background-color:
+  darkgoldenrod;
+  color: aliceblue;
+  transition: all 0.6s ease-in-out;
+  transition-delay: 0.1;
+  transition-behavior: initial;}
+
+
+
+/* heading section  */
+    .heading{
+  margin: 30px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      text-shadow: 4px 4px 4px rgba(0,0,0,0.5);
+    }
+
+/* table css */
+
+
+    table{
+      box-shadow: 4px 8px 8px 8px rgba(0,0,0,0.5);
+      border-radius: 9px;
+      margin: 45px;
+      border-collapse: separate;
+      border-spacing: 9px;
+    }
+/* th css */
+    .thead tr th {
+      transform: translatey(3px);
+      padding: 14px;
+      border-radius: 4px;
+      /* background-color: rgb(247, 172, 11); */
+      /* color: white; */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- html  -->
+  
+  <table border="1">
+    <caption> <h2 class="heading">periodic table</h2></caption>
+    <thead class="thead">
+      <!-- row 1 -->
+      <tr>
+        <th>H</th>
+       <th colspan="16" style="visibility: hidden;"></th>
+        <th>HE</th>
+      </tr>
+
+
+<!-- row 2 -->
+      <tr>
+        <th>LI</th>
+        <th>BE</th>
+        <th colspan="10" rowspan="2" style="visibility: hidden;"></th>
+        <th>B</th>
+        <th>C</th>
+        <th>N</th>
+        <th>0</th>
+        <th>F</th>
+        <th>NE</th>
+      </tr>
+
+<!-- row 3 -->
+      <tr>
+        <th>NA</th>
+        <th>BE</th>
+        <th>AI</th>
+        <th>SI</th>
+        <th>P</th>
+        <th>S</th>
+        <th>CI</th>
+        <th>AR</th>
+      </tr>
+
+<!-- row 4 -->
+      <tr>
+        <th>K</th>
+        <th>CA</th>
+        <th>SC</th>
+        <th>TI</th>
+        <th>V</th>
+        <th>CR</th>
+        <th>MN</th>
+        <th>FE</th>
+        <th>CO</th>
+        <th>NI</th>
+        <th>CU</th>
+        <th>ZN</th>
+        <th>GA</th>
+        <th>GE</th>
+        <th>AS</th>
+        <th>SE</th>
+        <th>BR</th>
+        <th>KR</th>
+      </tr>
+
+<!-- row 5 -->
+      <tr>
+        <th>RB</th>
+        <th>SR</th>
+        <th>Y</th>
+        <th>ZR</th>
+        <th>NB</th>
+        <th>MO</th>
+        <th>TC</th>
+        <th>RU</th>
+        <th>RH</th>
+        <th>PD</th>
+        <th>AG</th>
+        <th>CD</th>
+        <th>IN</th>
+        <th>SN</th>
+        <th>SB</th>
+        <th>TE</th>
+        <th>I</th>
+        <th>XE</th>
+      </tr>
+
+<!-- row 6 -->
+      <tr>
+        <th>CS</th>
+        <th>BA</th>
+        <th rowspan="2" style="visibility: hidden;"></th>
+        <th>HF</th>
+        <th>TA</th>
+        <th>W</th>
+        <th>RE</th>
+        <th>OS</th>
+        <th>IR</th>
+        <th>PT</th>
+        <th>AU</th>
+        <th>HG</th>
+        <th>TI</th>
+        <th>PB</th>
+        <th>BI</th>
+        <th>PO</th>
+        <th>AI</th>
+        <th>RN</th>
+      </tr>
+
+<!-- row 7 -->
+      <tr>
+        <th>FR</th>
+        <th>RA</th>
+        <th>RF</th>
+        <th>DB</th>
+        <th>SG</th>
+        <th>BH</th>
+        <th>HS</th>
+        <th>MT</th>
+        <th>DS</th>
+        <th>RG</th>
+        <th>CN</th>
+        <th>NH</th>
+        <th>FI</th>
+        <th>MC</th>
+        <th>LV</th>
+        <th>TS</th>
+        <th>OG</th>
+      </tr>
+
+<!-- row 8 -->
+      <tr>
+        <th colspan="2" rowspan="2" style="visibility: hidden;"></th>
+        <th>LA</th>
+        <th>CE</th>
+        <th>PR</th>
+        <th>ND</th>
+        <th>PM</th>
+        <th>SM</th>
+        <th>EU</th>
+        <th>GD</th>
+        <th>TB</th>
+        <th>DY</th>
+        <th>HO</th>
+        <th>ER</th>
+        <th>TM</th>
+        <th>YB</th>
+        <th>LU</th>
+        <th rowspan="2" style="visibility: hidden;"></th>
+      </tr>
+
+<!-- row 9 -->
+      <tr>
+        <th>AC</th>
+        <th>TH</th>
+        <th>PA</th>
+        <th>U</th>
+        <th>NP</th>
+        <th>PU</th>
+        <th>AM</th>
+        <th>CM</th>
+        <th>BK</th>
+        <th>CF</th>
+        <th>ES</th>
+        <th>FM</th>
+        <th>MD</th>
+        <th>NO</th>
+        <th>LR</th>
+      </tr>
+    </thead>
+  </table>
+</body>
+</html>
